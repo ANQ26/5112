@@ -1,3 +1,12 @@
-from .multimodal_analyzer import MultimodalAnalyzer, HealthContext, AnalysisResult
+from app.schemas import HealthContext, AnalysisResult
+from .multimodal_analyzer import (
+    EnhancedMultimodalAnalyzer,
+    MultimodalAnalyzer,
+)
 
-__all__ = ["MultimodalAnalyzer", "HealthContext", "AnalysisResult"]
+__all__ = [
+    "EnhancedMultimodalAnalyzer",
+    "MultimodalAnalyzer", 
+    "HealthContext",
+    "AnalysisResult",
+]

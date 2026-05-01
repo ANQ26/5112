@@ -1,3 +1,15 @@
-from .wearable_simulator import WearableSimulator, WearableData, HealthMetrics
+from .wearable_simulator import (
+    WearableSimulator,
+    WearableData,
+    HealthMetrics,
+    ActivityLevel,
+    SleepStage,
+)
 
-__all__ = ["WearableSimulator", "WearableData", "HealthMetrics"]
+__all__ = [
+    "WearableSimulator",
+    "WearableData",
+    "HealthMetrics",
+    "ActivityLevel",
+    "SleepStage",
+]
