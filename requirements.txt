@@ -1,0 +1,56 @@
+# 核心依赖
+fastapi==0.104.1
+uvicorn==0.24.0
+python-multipart==0.0.6
+pydantic==2.5.2
+pydantic-settings==2.1.0
+
+# 计算机视觉
+opencv-python==4.8.1.78
+mediapipe==0.10.9
+ultralytics==8.0.227
+numpy==1.24.3
+pillow==10.1.0
+
+# 图像处理
+scipy==1.11.4
+scikit-image==0.22.0
+
+# 深度学习
+torch==2.1.1
+torchvision==0.16.1
+transformers==4.36.0
+accelerate==0.25.0
+
+# 数据库
+sqlalchemy==2.0.23
+aiosqlite==0.19.0
+alembic==1.12.1
+
+# 数据处理
+pandas==2.1.4
+matplotlib==3.8.2
+seaborn==0.13.0
+
+# HTTP客户端
+httpx==0.25.2
+aiohttp==3.9.1
+
+# 任务队列
+celery==5.3.4
+redis==5.0.1
+
+# 环境变量
+python-dotenv==1.0.0
+
+# 日志
+loguru==0.7.2
+
+# 测试
+pytest==7.4.3
+pytest-asyncio==0.21.0
+pytest-cov==4.1.0
+
+# 前端相关
+jinja2==3.1.2
+aiofiles==23.2.1
